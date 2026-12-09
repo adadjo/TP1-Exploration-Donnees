@@ -1,0 +1,6 @@
+pli,séances d'entraînement,période de test,RMSE Naïf : demain = aujourd'hui,RMSE MM5 + Volume (énoncé),RMSE Clôture du jour + MM5 + Volume,RMSE Clôture du jour seule
+1,171,11 sept. 2020 → 10 mai 2021,2.5207,3.5828,2.509,2.5133
+2,337,11 mai 2021 → 4 janv. 2022,2.138,3.0177,2.1499,2.1596
+3,503,5 janv. 2022 → 1er sept. 2022,3.2948,4.9069,3.318,3.2975
+4,669,2 sept. 2022 → 2 mai 2023,2.9822,3.9506,2.9584,2.9762
+5,835,3 mai 2023 → 28 déc. 2023,2.1383,3.4481,2.1704,2.1507

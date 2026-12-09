@@ -1,0 +1,15 @@
+# Livrables gardés hors du dépôt (rapport Word, guide pas à pas)
+*.docx
+~$*.docx
+Livrables-hors-GitHub/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
+Thumbs.db

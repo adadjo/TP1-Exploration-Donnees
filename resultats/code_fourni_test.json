@@ -1,0 +1,80 @@
+{
+  "scikit_learn": "1.9.1",
+  "erreur_lecture_tel_quel": "URLError",
+  "bloc_finance_enonce": {
+    "MSE": 692.8485125328103,
+    "RMSE": 26.322015738404428,
+    "MAE": 21.188359159008883,
+    "R2": 0.4019559499950155
+  },
+  "diagnostic_finance": {
+    "ecart_type_moving_avg": 32.89701096902955,
+    "ecart_type_volume": 55821988.780156255,
+    "valeurs_singulieres": [
+      1578884272.2308292,
+      710.4669627790638
+    ],
+    "rapport": 4.4998039139070935e-07,
+    "tol": 1e-06,
+    "rang_retenu": 1,
+    "coef_moving_avg": 1.460266978229833e-13,
+    "coef_volume": -3.8372892352503646e-07,
+    "r2_volume_seul": 0.4019559499948224,
+    "n_train": 801,
+    "n_test": 201
+  },
+  "variantes_finance": [
+    {
+      "Modèle": "Code de l'énoncé (tol = 10⁻⁶)",
+      "MSE": 692.8485125328103,
+      "RMSE": 26.322015738404428,
+      "MAE": 21.188359159008883,
+      "R2": 0.4019559499950155,
+      "coef. Moving_Avg": 1.460266978229833e-13,
+      "coef. Volume": -3.8372892352503646e-07
+    },
+    {
+      "Modèle": "Variables standardisées",
+      "MSE": 8.621795932367059,
+      "RMSE": 2.936289483747653,
+      "MAE": 2.3031332506070585,
+      "R2": 0.9925579492999703,
+      "coef. Moving_Avg": 0.9871950052100589,
+      "coef. Volume": -8.055321978707077e-09
+    },
+    {
+      "Modèle": "tol = 10⁻¹²",
+      "MSE": 8.621795932367068,
+      "RMSE": 2.9362894837476547,
+      "MAE": 2.30313325060706,
+      "R2": 0.9925579492999703,
+      "coef. Moving_Avg": 0.9871950052100592,
+      "coef. Volume": -8.055321978707064e-09
+    },
+    {
+      "Modèle": "NumPy lstsq (solution exacte)",
+      "MSE": 8.62179591526651,
+      "RMSE": 2.9362894808357214,
+      "MAE": 2.3031332484036247,
+      "R2": 0.992557949314731,
+      "coef. Moving_Avg": 0.9871950052131298,
+      "coef. Volume": -8.055321965017015e-09
+    },
+    {
+      "Modèle": "scikit-learn 1.8.0 (mesuré à part)",
+      "MSE": 8.62179593236707,
+      "RMSE": 2.9362894837476547,
+      "MAE": null,
+      "R2": 0.9925579492999703,
+      "coef. Moving_Avg": 0.9871950052100588,
+      "coef. Volume": -8.05532197870716e-09
+    }
+  ],
+  "bloc_sante_enonce_sur_assurance": "KeyError : \"None of [Index(['Age', 'Visits', 'Chronic'], dtype='str')] are in the [columns]\"",
+  "bloc_sante_corrige": {
+    "MSE": 131201335.64669806,
+    "RMSE": 11454.315153980095,
+    "MAE": 9181.311632897381,
+    "R2": 0.15489592484270753
+  }
+}

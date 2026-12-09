@@ -1,0 +1,606 @@
+{
+  "source": "data/raw/owid_covid_hospitalisations_extrait.csv",
+  "indicateur": "Weekly new hospital admissions",
+  "pays": [
+    "Belgique",
+    "France",
+    "Allemagne",
+    "Italie",
+    "Espagne",
+    "Suisse"
+  ],
+  "lignes_fichier": 49348,
+  "valeurs_manquantes": 0,
+  "doublons": 0,
+  "valeurs_negatives": 0,
+  "bilan_series": [
+    {
+      "index": "Belgique",
+      "jours renseignés": "1203",
+      "du": "2020-03-12",
+      "au": "2023-06-27",
+      "trous dans le calendrier": "0",
+      "jours identiques à la veille": "23"
+    },
+    {
+      "index": "France",
+      "jours renseignés": "1102",
+      "du": "2020-03-25",
+      "au": "2023-03-31",
+      "trous dans le calendrier": "0",
+      "jours identiques à la veille": "3"
+    },
+    {
+      "index": "Allemagne",
+      "jours renseignés": "1214",
+      "du": "2020-03-01",
+      "au": "2023-06-27",
+      "trous dans le calendrier": "0",
+      "jours identiques à la veille": "9"
+    },
+    {
+      "index": "Italie",
+      "jours renseignés": "1479",
+      "du": "2020-02-26",
+      "au": "2024-03-14",
+      "trous dans le calendrier": "0",
+      "jours identiques à la veille": "7"
+    },
+    {
+      "index": "Espagne",
+      "jours renseignés": "1039",
+      "du": "2020-08-07",
+      "au": "2023-06-11",
+      "trous dans le calendrier": "0",
+      "jours identiques à la veille": "1"
+    },
+    {
+      "index": "Suisse",
+      "jours renseignés": "1037",
+      "du": "2020-03-01",
+      "au": "2023-01-01",
+      "trous dans le calendrier": "0",
+      "jours identiques à la veille": "41"
+    }
+  ],
+  "statistiques_absolu": [
+    {
+      "entity": "Belgique",
+      "n": 1203,
+      "moyenne": 922.7514546965918,
+      "écart-type": 798.1997968624626,
+      "minimum": 34.0,
+      "Q1": 383.0,
+      "médiane": 739.0,
+      "Q3": 1200.0,
+      "maximum": 4991.0,
+      "écart-type / moyenne": 0.8650214451571004,
+      "asymétrie": 2.0322359709521747
+    },
+    {
+      "entity": "France",
+      "n": 1102,
+      "moyenne": 6643.2722323049,
+      "écart-type": 4991.49734035349,
+      "minimum": 510.0,
+      "Q1": 2493.0,
+      "médiane": 5520.0,
+      "Q3": 9615.75,
+      "maximum": 25045.0,
+      "écart-type / moyenne": 0.7513612517760208,
+      "asymétrie": 1.0021074592419703
+    },
+    {
+      "entity": "Allemagne",
+      "n": 1214,
+      "moyenne": 5549.383855024712,
+      "écart-type": 4029.397533425712,
+      "minimum": 24.0,
+      "Q1": 1715.75,
+      "médiane": 5330.0,
+      "Q3": 8500.25,
+      "maximum": 19213.0,
+      "écart-type / moyenne": 0.7260981829139964,
+      "asymétrie": 0.4172114897058349
+    },
+    {
+      "entity": "Italie",
+      "n": 1479,
+      "moyenne": 3875.1818796484113,
+      "écart-type": 3749.517708279994,
+      "minimum": 165.0,
+      "Q1": 1295.5,
+      "médiane": 2453.0,
+      "Q3": 5123.0,
+      "maximum": 18411.0,
+      "écart-type / moyenne": 0.96757205848108,
+      "asymétrie": 1.5865363489627802
+    },
+    {
+      "entity": "Espagne",
+      "n": 1039,
+      "moyenne": 5341.0750721847935,
+      "écart-type": 4034.261662558441,
+      "minimum": 1024.0,
+      "Q1": 2170.0,
+      "médiane": 4045.0,
+      "Q3": 7166.0,
+      "maximum": 22669.0,
+      "écart-type / moyenne": 0.7553276462201468,
+      "asymétrie": 1.5731761057017049
+    },
+    {
+      "entity": "Suisse",
+      "n": 1037,
+      "moyenne": 429.1485053037608,
+      "écart-type": 368.6647868038584,
+      "minimum": 4.0,
+      "Q1": 158.0,
+      "médiane": 339.0,
+      "Q3": 562.0,
+      "maximum": 1747.0,
+      "écart-type / moyenne": 0.8590610994739672,
+      "asymétrie": 1.2120946553109107
+    }
+  ],
+  "statistiques_par_million": [
+    {
+      "entity": "Belgique",
+      "n": 1203,
+      "moyenne": 79.1658769742311,
+      "écart-type": 68.48019413554373,
+      "minimum": 2.917,
+      "Q1": 32.859,
+      "médiane": 63.401,
+      "Q3": 102.952,
+      "maximum": 428.194,
+      "écart-type / moyenne": 0.8650216071986973,
+      "asymétrie": 2.032235808675981
+    },
+    {
+      "entity": "France",
+      "n": 1102,
+      "moyenne": 97.96458620689656,
+      "écart-type": 73.60679673334253,
+      "minimum": 7.521,
+      "Q1": 36.7625,
+      "médiane": 81.4,
+      "Q3": 141.79825,
+      "maximum": 369.324,
+      "écart-type / moyenne": 0.7513612784306409,
+      "asymétrie": 1.0021064149114383
+    },
+    {
+      "entity": "Allemagne",
+      "n": 1214,
+      "moyenne": 66.56344810543658,
+      "écart-type": 48.33158909596288,
+      "minimum": 0.288,
+      "Q1": 20.580000000000002,
+      "médiane": 63.932,
+      "Q3": 101.958,
+      "maximum": 230.455,
+      "écart-type / moyenne": 0.7260980383619189,
+      "asymétrie": 0.4172118485222931
+    },
+    {
+      "entity": "Italie",
+      "n": 1479,
+      "moyenne": 65.63937322515213,
+      "écart-type": 63.51080640796472,
+      "minimum": 2.795,
+      "Q1": 21.9435,
+      "médiane": 41.55,
+      "Q3": 86.7755,
+      "maximum": 311.853,
+      "écart-type / moyenne": 0.9675717985623336,
+      "asymétrie": 1.5865367216756345
+    },
+    {
+      "entity": "Espagne",
+      "n": 1039,
+      "moyenne": 112.30506833493745,
+      "écart-type": 84.8271214871171,
+      "minimum": 21.531,
+      "Q1": 45.628,
+      "médiane": 85.053,
+      "Q3": 150.67700000000002,
+      "maximum": 476.654,
+      "écart-type / moyenne": 0.7553276334254977,
+      "asymétrie": 1.573176423160048
+    },
+    {
+      "entity": "Suisse",
+      "n": 1037,
+      "moyenne": 49.09900289296046,
+      "écart-type": 42.179044564447906,
+      "minimum": 0.458,
+      "Q1": 18.077,
+      "médiane": 38.785,
+      "Q3": 64.299,
+      "maximum": 199.875,
+      "écart-type / moyenne": 0.859061123021203,
+      "asymétrie": 1.2120945955233529
+    }
+  ],
+  "periode_commune": {
+    "debut": "2020-08-07",
+    "fin": "2023-01-01"
+  },
+  "statistiques_periode_commune": [
+    {
+      "entity": "Belgique",
+      "n": 878,
+      "moyenne": 86.41201366742605,
+      "écart-type": 66.81816379188946,
+      "minimum": 9.008,
+      "Q1": 36.462,
+      "médiane": 74.85499999999999,
+      "Q3": 112.36749999999999,
+      "maximum": 428.194,
+      "écart-type / moyenne": 0.7732508589494576,
+      "asymétrie": 2.0689799255842267
+    },
+    {
+      "entity": "France",
+      "n": 878,
+      "moyenne": 105.65702391799547,
+      "écart-type": 67.66175649572827,
+      "minimum": 11.266,
+      "Q1": 49.205,
+      "médiane": 99.531,
+      "Q3": 145.10449999999997,
+      "maximum": 301.107,
+      "écart-type / moyenne": 0.6403905200684357,
+      "asymétrie": 0.7335767460617396
+    },
+    {
+      "entity": "Allemagne",
+      "n": 878,
+      "moyenne": 76.89625398633255,
+      "écart-type": 47.73086826496731,
+      "minimum": 3.778,
+      "Q1": 37.924,
+      "médiane": 78.512,
+      "Q3": 113.527,
+      "maximum": 230.455,
+      "écart-type / moyenne": 0.6207177305860822,
+      "asymétrie": 0.27255632843775207
+    },
+    {
+      "entity": "Italie",
+      "n": 878,
+      "moyenne": 85.55837357630962,
+      "écart-type": 63.78726877925078,
+      "minimum": 7.673,
+      "Q1": 36.2395,
+      "médiane": 69.65899999999999,
+      "Q3": 114.59649999999999,
+      "maximum": 295.626,
+      "écart-type / moyenne": 0.7455409226819726,
+      "asymétrie": 1.1311753104467297
+    },
+    {
+      "entity": "Espagne",
+      "n": 878,
+      "moyenne": 125.79873804100242,
+      "écart-type": 85.58760196867136,
+      "minimum": 21.531,
+      "Q1": 63.69525,
+      "médiane": 109.5805,
+      "Q3": 160.73325,
+      "maximum": 476.654,
+      "écart-type / moyenne": 0.6803534224705436,
+      "asymétrie": 1.4573736707711817
+    },
+    {
+      "entity": "Suisse",
+      "n": 878,
+      "moyenne": 54.01572665148072,
+      "écart-type": 41.570500055258385,
+      "minimum": 1.945,
+      "Q1": 23.16825,
+      "médiane": 42.103,
+      "Q3": 73.85175,
+      "maximum": 199.875,
+      "écart-type / moyenne": 0.769599941207471,
+      "asymétrie": 1.2221715879431772
+    }
+  ],
+  "comparaison_dimanches": [
+    {
+      "entity": "Belgique",
+      "jours (n)": 1203,
+      "dimanches (n)": 172,
+      "moyenne, tous les jours": 922.7514546965918,
+      "moyenne, dimanches": 922.0406976744187,
+      "médiane, tous les jours": 739.0,
+      "médiane, dimanches": 744.5
+    },
+    {
+      "entity": "France",
+      "jours (n)": 1102,
+      "dimanches (n)": 157,
+      "moyenne, tous les jours": 6643.2722323049,
+      "moyenne, dimanches": 6646.133757961784,
+      "médiane, tous les jours": 5520.0,
+      "médiane, dimanches": 5512.0
+    },
+    {
+      "entity": "Allemagne",
+      "jours (n)": 1214,
+      "dimanches (n)": 174,
+      "moyenne, tous les jours": 5549.383855024712,
+      "moyenne, dimanches": 5531.390804597701,
+      "médiane, tous les jours": 5330.0,
+      "médiane, dimanches": 5252.5
+    },
+    {
+      "entity": "Italie",
+      "jours (n)": 1479,
+      "dimanches (n)": 211,
+      "moyenne, tous les jours": 3875.1818796484113,
+      "moyenne, dimanches": 3879.872037914692,
+      "médiane, tous les jours": 2453.0,
+      "médiane, dimanches": 2400.0
+    },
+    {
+      "entity": "Espagne",
+      "jours (n)": 1039,
+      "dimanches (n)": 149,
+      "moyenne, tous les jours": 5341.0750721847935,
+      "moyenne, dimanches": 5327.248322147651,
+      "médiane, tous les jours": 4045.0,
+      "médiane, dimanches": 4002.0
+    },
+    {
+      "entity": "Suisse",
+      "jours (n)": 1037,
+      "dimanches (n)": 149,
+      "moyenne, tous les jours": 429.1485053037608,
+      "moyenne, dimanches": 427.33557046979865,
+      "médiane, tous les jours": 339.0,
+      "médiane, dimanches": 341.0
+    }
+  ],
+  "aberrants_iqr": [
+    {
+      "pays": "Belgique",
+      "seuil haut": 208.0915,
+      "jours au-dessus": 59,
+      "jours en dessous": 0,
+      "part des jours": 4.904405652535329
+    },
+    {
+      "pays": "France",
+      "seuil haut": 299.35187499999995,
+      "jours au-dessus": 13,
+      "jours en dessous": 0,
+      "part des jours": 1.17967332123412
+    },
+    {
+      "pays": "Allemagne",
+      "seuil haut": 224.025,
+      "jours au-dessus": 1,
+      "jours en dessous": 0,
+      "part des jours": 0.08237232289950577
+    },
+    {
+      "pays": "Italie",
+      "seuil haut": 184.02349999999998,
+      "jours au-dessus": 111,
+      "jours en dessous": 0,
+      "part des jours": 7.505070993914807
+    },
+    {
+      "pays": "Espagne",
+      "seuil haut": 308.25050000000005,
+      "jours au-dessus": 34,
+      "jours en dessous": 0,
+      "part des jours": 3.2723772858517806
+    },
+    {
+      "pays": "Suisse",
+      "seuil haut": 133.632,
+      "jours au-dessus": 58,
+      "jours en dessous": 0,
+      "part des jours": 5.593056894889104
+    }
+  ],
+  "episodes": [
+    {
+      "pays": "Belgique",
+      "début": "2020-03-26",
+      "fin": "2020-04-14",
+      "jours": "20",
+      "pic": "2020-04-02",
+      "valeur au pic": "341.5"
+    },
+    {
+      "pays": "Belgique",
+      "début": "2020-10-22",
+      "fin": "2020-11-20",
+      "jours": "30",
+      "pic": "2020-11-03",
+      "valeur au pic": "428.2"
+    },
+    {
+      "pays": "Belgique",
+      "début": "2022-01-28",
+      "fin": "2022-02-06",
+      "jours": "9",
+      "pic": "2022-02-02",
+      "valeur au pic": "221.0"
+    },
+    {
+      "pays": "France",
+      "début": "2020-03-30",
+      "fin": "2020-04-09",
+      "jours": "11",
+      "pic": "2020-04-03",
+      "valeur au pic": "369.3"
+    },
+    {
+      "pays": "France",
+      "début": "2022-02-04",
+      "fin": "2022-02-05",
+      "jours": "2",
+      "pic": "2022-02-04",
+      "valeur au pic": "301.1"
+    },
+    {
+      "pays": "Allemagne",
+      "début": "2022-10-11",
+      "fin": "2022-10-11",
+      "jours": "1",
+      "pic": "2022-10-11",
+      "valeur au pic": "230.5"
+    },
+    {
+      "pays": "Italie",
+      "début": "2020-03-13",
+      "fin": "2020-04-02",
+      "jours": "21",
+      "pic": "2020-03-23",
+      "valeur au pic": "311.9"
+    },
+    {
+      "pays": "Italie",
+      "début": "2020-10-26",
+      "fin": "2020-12-04",
+      "jours": "40",
+      "pic": "2020-11-11",
+      "valeur au pic": "295.6"
+    },
+    {
+      "pays": "Italie",
+      "début": "2021-03-07",
+      "fin": "2021-04-07",
+      "jours": "32",
+      "pic": "2021-03-19",
+      "valeur au pic": "223.0"
+    },
+    {
+      "pays": "Italie",
+      "début": "2022-01-07",
+      "fin": "2022-01-24",
+      "jours": "18",
+      "pic": "2022-01-10",
+      "valeur au pic": "195.8"
+    },
+    {
+      "pays": "Espagne",
+      "début": "2021-01-15",
+      "fin": "2021-02-08",
+      "jours": "25",
+      "pic": "2021-01-25",
+      "valeur au pic": "476.7"
+    },
+    {
+      "pays": "Espagne",
+      "début": "2022-01-15",
+      "fin": "2022-01-23",
+      "jours": "9",
+      "pic": "2022-01-19",
+      "valeur au pic": "314.3"
+    },
+    {
+      "pays": "Suisse",
+      "début": "2020-03-27",
+      "fin": "2020-03-30",
+      "jours": "4",
+      "pic": "2020-03-28",
+      "valeur au pic": "135.9"
+    },
+    {
+      "pays": "Suisse",
+      "début": "2020-10-25",
+      "fin": "2020-12-19",
+      "jours": "54",
+      "pic": "2020-11-03",
+      "valeur au pic": "199.9"
+    }
+  ],
+  "impulsions": [
+    {
+      "pays": "France",
+      "date": "2021-04-05",
+      "jour": "lundi",
+      "sens": "creux",
+      "niveau la veille": "13968.0",
+      "variation ce jour-là": "-880.0",
+      "variation 7 jours après": "953.0",
+      "z robuste": "-6.701392061896494"
+    },
+    {
+      "pays": "France",
+      "date": "2022-04-18",
+      "jour": "lundi",
+      "sens": "creux",
+      "niveau la veille": "11776.0",
+      "variation ce jour-là": "-1758.0",
+      "variation 7 jours après": "1494.0",
+      "z robuste": "-7.436260623229463"
+    },
+    {
+      "pays": "France",
+      "date": "2023-02-08",
+      "jour": "mercredi",
+      "sens": "pic",
+      "niveau la veille": "1977.0",
+      "variation ce jour-là": "2971.0",
+      "variation 7 jours après": "-3074.0",
+      "z robuste": "36.65550691046442"
+    },
+    {
+      "pays": "Allemagne",
+      "date": "2022-04-16",
+      "jour": "samedi",
+      "sens": "creux",
+      "niveau la veille": "9130.0",
+      "variation ce jour-là": "-886.0",
+      "variation 7 jours après": "628.0",
+      "z robuste": "-6.797465316283609"
+    },
+    {
+      "pays": "Allemagne",
+      "date": "2022-04-19",
+      "jour": "mardi",
+      "sens": "creux",
+      "niveau la veille": "7929.0",
+      "variation ce jour-là": "-1301.0",
+      "variation 7 jours après": "977.0",
+      "z robuste": "-11.564095195084233"
+    },
+    {
+      "pays": "Allemagne",
+      "date": "2022-12-27",
+      "jour": "mardi",
+      "sens": "creux",
+      "niveau la veille": "13813.0",
+      "variation ce jour-là": "-3102.0",
+      "variation 7 jours après": "2373.0",
+      "z robuste": "-10.654899713153117"
+    },
+    {
+      "pays": "Allemagne",
+      "date": "2023-04-11",
+      "jour": "mardi",
+      "sens": "creux",
+      "niveau la veille": "4046.0",
+      "variation ce jour-là": "-1344.0",
+      "variation 7 jours après": "921.0",
+      "z robuste": "-8.182972798933033"
+    },
+    {
+      "pays": "Allemagne",
+      "date": "2023-05-02",
+      "jour": "mardi",
+      "sens": "creux",
+      "niveau la veille": "2753.0",
+      "variation ce jour-là": "-803.0",
+      "variation 7 jours après": "579.0",
+      "z robuste": "-8.344103427718524"
+    }
+  ]
+}

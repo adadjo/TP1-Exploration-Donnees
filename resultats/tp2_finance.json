@@ -1,0 +1,134 @@
+{
+  "scikit_learn": "1.9.1",
+  "protocole_enonce": {
+    "MSE": 8.621795932367059,
+    "RMSE": 2.936289483747653,
+    "MAE": 2.3031332506070585,
+    "R2": 0.9925579492999703,
+    "n_train": 801,
+    "n_test": 201
+  },
+  "fuite_cible": {
+    "ecart_max_reconstruction": 2.2737367544323206e-13
+  },
+  "decoupage_aleatoire": {
+    "part_voisin_a_1_seance": 0.9601990049751243,
+    "distance_max": 2,
+    "distance_mediane_chrono": 101.0,
+    "distance_max_chrono": 201
+  },
+  "protocole_corrige": {
+    "n_train": 800,
+    "n_test": 201,
+    "train_debut": "2020-01-08",
+    "train_fin": "2023-03-13",
+    "test_debut": "2023-03-14",
+    "test_fin": "2023-12-28",
+    "cours_moyen_test": 179.15736318407963,
+    "erreur_naive_relative_au_cours": 0.011712700865216075,
+    "droite_close_seule": {
+      "pente": 0.993756602358073,
+      "constante": 0.9166130160646446
+    }
+  },
+  "metriques": [
+    {
+      "Modèle": "Naïf : demain = aujourd'hui",
+      "MSE": 4.40335223880597,
+      "RMSE": 2.098416602776,
+      "MAE": 1.5907462686567166,
+      "R2": 0.9624421428000379,
+      "RMSE relatif au naïf": 0.0
+    },
+    {
+      "Modèle": "MM5 + Volume (énoncé)",
+      "MSE": 11.419749801157106,
+      "RMSE": 3.3793120307478426,
+      "MAE": 2.7142850099753697,
+      "R2": 0.9025966334213916,
+      "RMSE relatif au naïf": 0.6104104524703737
+    },
+    {
+      "Modèle": "Clôture du jour + MM5 + Volume",
+      "MSE": 4.559871596162205,
+      "RMSE": 2.135385584891451,
+      "MAE": 1.6178353691221836,
+      "R2": 0.9611071299839364,
+      "RMSE relatif au naïf": 0.01761756081539989
+    },
+    {
+      "Modèle": "Clôture du jour seule",
+      "MSE": 4.485196207601682,
+      "RMSE": 2.1178281817941893,
+      "MAE": 1.6132017041192634,
+      "R2": 0.9617440646255013,
+      "RMSE relatif au naïf": 0.009250583984376393
+    }
+  ],
+  "validation_progressive": [
+    {
+      "pli": 1,
+      "séances d'entraînement": 171,
+      "période de test": "11 sept. 2020 → 10 mai 2021",
+      "RMSE Naïf : demain = aujourd'hui": 2.5206935123359457,
+      "RMSE MM5 + Volume (énoncé)": 3.582822819659176,
+      "RMSE Clôture du jour + MM5 + Volume": 2.508983295567064,
+      "RMSE Clôture du jour seule": 2.5133148067353015
+    },
+    {
+      "pli": 2,
+      "séances d'entraînement": 337,
+      "période de test": "11 mai 2021 → 4 janv. 2022",
+      "RMSE Naïf : demain = aujourd'hui": 2.137999994364737,
+      "RMSE MM5 + Volume (énoncé)": 3.0176935144305985,
+      "RMSE Clôture du jour + MM5 + Volume": 2.1499150437076566,
+      "RMSE Clôture du jour seule": 2.1595534207903966
+    },
+    {
+      "pli": 3,
+      "séances d'entraînement": 503,
+      "période de test": "5 janv. 2022 → 1er sept. 2022",
+      "RMSE Naïf : demain = aujourd'hui": 3.2947589816233833,
+      "RMSE MM5 + Volume (énoncé)": 4.906899625463705,
+      "RMSE Clôture du jour + MM5 + Volume": 3.318040926724812,
+      "RMSE Clôture du jour seule": 3.297530787052922
+    },
+    {
+      "pli": 4,
+      "séances d'entraînement": 669,
+      "période de test": "2 sept. 2022 → 2 mai 2023",
+      "RMSE Naïf : demain = aujourd'hui": 2.9822155587003145,
+      "RMSE MM5 + Volume (énoncé)": 3.950615787333735,
+      "RMSE Clôture du jour + MM5 + Volume": 2.9584069558939725,
+      "RMSE Clôture du jour seule": 2.976215937586364
+    },
+    {
+      "pli": 5,
+      "séances d'entraînement": 835,
+      "période de test": "3 mai 2023 → 28 déc. 2023",
+      "RMSE Naïf : demain = aujourd'hui": 2.1383480844148086,
+      "RMSE MM5 + Volume (énoncé)": 3.448094498427352,
+      "RMSE Clôture du jour + MM5 + Volume": 2.1704486936258776,
+      "RMSE Clôture du jour seule": 2.1507481661130528
+    }
+  ],
+  "validation_progressive_rmse_moyen": {
+    "RMSE Naïf : demain = aujourd'hui": 2.6148032262878376,
+    "RMSE MM5 + Volume (énoncé)": 3.7812252490629135,
+    "RMSE Clôture du jour + MM5 + Volume": 2.6211589831038764,
+    "RMSE Clôture du jour seule": 2.619472623655607
+  },
+  "rendements": {
+    "r2_modele": -0.07077830692680531,
+    "r2_rendement_du_jour_seul": -0.04454557336562237,
+    "autocorrelation_rendements": -0.13309954289591716,
+    "autocorrelation_rendements_hors_crise": -0.02930878308797896,
+    "autocorrelation_cours": 0.996837919586443,
+    "exactitude_sens": 0.5202020202020202,
+    "incertitude_exactitude": 0.035533452725935076,
+    "part_hausses_test": 0.5404040404040404,
+    "n_test": 198,
+    "rmse_prix_via_rendement": 2.174361926844889,
+    "rmse_prix_naif_memes_dates": 2.1034023664414554
+  }
+}

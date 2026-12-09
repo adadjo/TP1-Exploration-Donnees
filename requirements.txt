@@ -1,0 +1,22 @@
+# Dépendances pour exécuter les notebooks et les scripts (Python 3.10 ou plus récent).
+# Les bornes basses sont les plus anciennes versions testées ; voir README.md.
+
+# Calcul, tableaux, graphiques, modèles
+pandas>=2.2
+numpy>=2.1
+matplotlib>=3.9
+scikit-learn>=1.5
+scipy>=1.14
+
+# Exécution des notebooks (Jupyter) et du script scripts/executer_tout.py
+ipykernel
+nbclient
+nbformat
+jupyterlab
+
+# Seul le code de l'énoncé en a besoin (notebook 00) : il importe seaborn sans l'utiliser
+seaborn>=0.13
+
+# Seulement pour retélécharger les cours depuis Yahoo Finance
+# (python scripts/telecharger_donnees.py) ; les données sont déjà dans data/raw/
+yfinance>=1.8

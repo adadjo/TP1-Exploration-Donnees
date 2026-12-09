@@ -1,0 +1,5 @@
+groupe,assurés,erreur moyenne ($),RMSE ($),frais moyens ($)
+"fumeur, IMC < 30",24,914.0,4545.0,22923.0
+"fumeur, IMC ≥ 30",30,-545.0,5027.0,41429.0
+"non-fumeur, IMC < 30",95,-230.0,3935.0,7640.0
+"non-fumeur, IMC ≥ 30",119,-323.0,4472.0,8039.0

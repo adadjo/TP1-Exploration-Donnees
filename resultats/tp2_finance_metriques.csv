@@ -1,0 +1,6 @@
+Modèle,MSE,RMSE,MAE,R2,RMSE relatif au naïf
+Naïf : demain = aujourd'hui,4.4034,2.0984,1.5907,0.9624,0.0
+MM5 + Volume (énoncé),11.4197,3.3793,2.7143,0.9026,0.6104
+Clôture du jour + MM5 + Volume,4.5599,2.1354,1.6178,0.9611,0.0176
+Clôture du jour seule,4.4852,2.1178,1.6132,0.9617,0.0093
+Via le rendement prévu (autre période de test),4.7278,2.1744,1.6461,0.9569,0.0337

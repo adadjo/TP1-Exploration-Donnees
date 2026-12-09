@@ -1,0 +1,72 @@
+{
+  "source": "data/raw/AAPL_2020-01-01_2023-12-31.csv",
+  "nb_seances": 1006,
+  "debut": "2020-01-02",
+  "fin": "2023-12-29",
+  "valeurs_manquantes": 0,
+  "doublons_dates": 0,
+  "jours_ouvres_absents": 36,
+  "intervalle_max_jours": 4,
+  "close_premier": 75.088,
+  "close_dernier": 192.53,
+  "close_max": 198.11,
+  "date_close_max": "2023-12-14",
+  "close_min": 56.092,
+  "date_close_min": "2020-03-23",
+  "close_moyenne": 140.80812922465208,
+  "close_ecart_type": 33.31385933171559,
+  "close_mediane": 145.86,
+  "variation_totale": 1.5640581717451525,
+  "variation_annuelle": 0.26623009914744067,
+  "rendement_moyen_quotidien": 0.0011605874120609362,
+  "rendement_ecart_type_quotidien": 0.021147334601769804,
+  "volatilite_annualisee": 0.3357035294889243,
+  "asymetrie_rendements": 0.07917156205785256,
+  "kurtosis_exces_rendements": 4.879718329185977,
+  "part_jours_hausse": 0.5243781094527363,
+  "plus_forte_hausse": 0.11982532188149597,
+  "date_plus_forte_hausse": "2020-03-13",
+  "plus_forte_baisse": -0.1286460506813636,
+  "date_plus_forte_baisse": "2020-03-16",
+  "nb_jours_extremes_z4": 15,
+  "volatilite_20j_max": 1.0795410707370052,
+  "date_volatilite_20j_max": "2020-03-27",
+  "croisements_mm50_mm200": [
+    {
+      "date": "2022-06-03",
+      "sens": "MM50 passe sous MM200"
+    },
+    {
+      "date": "2022-09-28",
+      "sens": "MM50 passe au-dessus de MM200"
+    },
+    {
+      "date": "2022-09-30",
+      "sens": "MM50 passe sous MM200"
+    },
+    {
+      "date": "2023-03-23",
+      "sens": "MM50 passe au-dessus de MM200"
+    }
+  ],
+  "simulation_valeurs_manquantes": [
+    {
+      "Traitement": "Supprimer les lignes (dropna)",
+      "Séances conservées": 960,
+      "Erreur moyenne sur les clôtures effacées ($)": null,
+      "Erreur moyenne de la MM5 ($)": 0.11642112970711756
+    },
+    {
+      "Traitement": "Reporter la veille (ffill)",
+      "Séances conservées": 1006,
+      "Erreur moyenne sur les clôtures effacées ($)": 2.4589782608695656,
+      "Erreur moyenne de la MM5 ($)": 0.10714091816367699
+    },
+    {
+      "Traitement": "Interpolation linéaire dans le temps",
+      "Séances conservées": 1006,
+      "Erreur moyenne sur les clôtures effacées ($)": 1.6546804347826085,
+      "Erreur moyenne de la MM5 ($)": 0.07092305389222074
+    }
+  ]
+}

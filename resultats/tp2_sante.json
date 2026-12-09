@@ -1,0 +1,289 @@
+{
+  "scikit_learn": "1.9.1",
+  "n_assures": 1338,
+  "doublons": 1,
+  "valeurs_manquantes": 0,
+  "frais_moyens": 13270.422265141257,
+  "frais_medians": 9382.033,
+  "asymetrie_frais": 1.5158796580240388,
+  "seuil_iqr": 34489.350562499996,
+  "n_hors_seuil": 139,
+  "part_fumeurs_hors_seuil": 0.9784172661870504,
+  "part_fumeurs": 0.20478325859491778,
+  "frais_moyens_par_groupe": [
+    {
+      "fumeur": "fumeur",
+      "obese": "IMC < 30",
+      "assurés": 129,
+      "frais moyens ($)": 21363.0,
+      "frais médians ($)": 20167.0
+    },
+    {
+      "fumeur": "fumeur",
+      "obese": "IMC ≥ 30",
+      "assurés": 145,
+      "frais moyens ($)": 41558.0,
+      "frais médians ($)": 40904.0
+    },
+    {
+      "fumeur": "non-fumeur",
+      "obese": "IMC < 30",
+      "assurés": 502,
+      "frais moyens ($)": 7977.0,
+      "frais médians ($)": 6762.0
+    },
+    {
+      "fumeur": "non-fumeur",
+      "obese": "IMC ≥ 30",
+      "assurés": 562,
+      "frais moyens ($)": 8843.0,
+      "frais médians ($)": 8076.0
+    }
+  ],
+  "m1_enonce": {
+    "MSE": 131201335.64669806,
+    "RMSE": 11454.315153980095,
+    "MAE": 9181.311632897381,
+    "R2": 0.15489592484270753,
+    "n_train": 1070,
+    "n_test": 268
+  },
+  "reference_moyenne": {
+    "MSE": 155391443.68461317,
+    "RMSE": 12465.610441715768,
+    "MAE": 9593.33846086229,
+    "R2": -0.0009192486886582252
+  },
+  "metriques": [
+    {
+      "Modèle": "M1 : age, bmi, enfants",
+      "variables": 3,
+      "MSE": 131201335.64669806,
+      "RMSE": 11454.315153980095,
+      "MAE": 9181.311632897381,
+      "R2": 0.15489592484270753,
+      "prédictions < 0": 0,
+      "RMSE (VC)": 11377.421578978265,
+      "R2 (VC)": 0.1082608254878725,
+      "écart-type R2 (VC)": 0.046135467398700766
+    },
+    {
+      "Modèle": "M2 : + fumeur",
+      "variables": 4,
+      "MSE": 33981653.95019775,
+      "RMSE": 5829.378521780666,
+      "MAE": 4213.798594527247,
+      "R2": 0.7811147722517887,
+      "prédictions < 0": 4,
+      "RMSE (VC)": 6076.206184501032,
+      "R2 (VC)": 0.7403556022146919,
+      "écart-type R2 (VC)": 0.057333378140349014
+    },
+    {
+      "Modèle": "M3 : + sexe, région",
+      "variables": 8,
+      "MSE": 33596915.851361476,
+      "RMSE": 5796.284659276274,
+      "MAE": 4181.19447375365,
+      "R2": 0.7835929767120722,
+      "prédictions < 0": 4,
+      "RMSE (VC)": 6077.226920941315,
+      "R2 (VC)": 0.7401956629640443,
+      "écart-type R2 (VC)": 0.05777785559236654
+    },
+    {
+      "Modèle": "M4 : + obésité, fumeur × obésité",
+      "variables": 10,
+      "MSE": 19713399.093816806,
+      "RMSE": 4439.977375372177,
+      "MAE": 2464.927850018444,
+      "R2": 0.873020546419979,
+      "prédictions < 0": 0,
+      "RMSE (VC)": 4489.512953016172,
+      "R2 (VC)": 0.8578788800482542,
+      "écart-type R2 (VC)": 0.03305204161236434
+    },
+    {
+      "Modèle": "M5 : + âge²",
+      "variables": 11,
+      "MSE": 19047512.131151512,
+      "RMSE": 4364.345555882521,
+      "MAE": 2390.440153583453,
+      "R2": 0.8773097084393193,
+      "prédictions < 0": 0,
+      "RMSE (VC)": 4448.842427467456,
+      "R2 (VC)": 0.8603146250550864,
+      "écart-type R2 (VC)": 0.033305622619789824
+    }
+  ],
+  "decoupages_repetes": [
+    {
+      "modele": "M1 : age, bmi, enfants",
+      "moyenne": 0.11126500180947214,
+      "écart-type": 0.0354706325578508,
+      "5e centile": 0.05234969338708773,
+      "95e centile": 0.16015515724224372,
+      "minimum": -0.07917620167397499,
+      "maximum": 0.1796215030699415,
+      "R² avec random_state=42": 0.15489592484270753
+    },
+    {
+      "modele": "M4 : + obésité, fumeur × obésité",
+      "moyenne": 0.8615519420357713,
+      "écart-type": 0.02855929269682851,
+      "5e centile": 0.8107772895540984,
+      "95e centile": 0.8998775258042697,
+      "minimum": 0.756533883114922,
+      "maximum": 0.9313903336974009,
+      "R² avec random_state=42": 0.873020546419979
+    },
+    {
+      "modele": "M5 : + âge²",
+      "moyenne": 0.8638012086916234,
+      "écart-type": 0.028443746900810037,
+      "5e centile": 0.8132395388310492,
+      "95e centile": 0.9022781775482406,
+      "minimum": 0.760097169496663,
+      "maximum": 0.9311289221731928,
+      "R² avec random_state=42": 0.8773097084393193
+    }
+  ],
+  "ecart_M5_moins_M4": {
+    "moyenne": 0.00224926665585197,
+    "ecart_type": 0.002263425460413154,
+    "part_M5_meilleur": 0.83
+  },
+  "pentes_par_groupe": [
+    {
+      "groupe": "non-fumeurs",
+      "assurés": 1064,
+      "pente de l'IMC ($ par point)": 83.35055766172228,
+      "corrélation IMC-frais": 0.08403654312833271,
+      "pente de l'âge ($ par an)": 267.2489128311997,
+      "corrélation âge-frais": 0.6279467837664194
+    },
+    {
+      "groupe": "fumeurs",
+      "assurés": 274,
+      "pente de l'IMC ($ par point)": 1473.1062547014208,
+      "corrélation IMC-frais": 0.8064806070155406,
+      "pente de l'âge ($ par an)": 305.23760210982874,
+      "corrélation âge-frais": 0.3682244437307777
+    }
+  ],
+  "non_fumeurs_sous_estimes": {
+    "n": 96,
+    "sur": 1064,
+    "profil": [
+      {
+        "groupe": "non-fumeurs sous-estimés de plus de 5 000 $",
+        "age": 39.3,
+        "bmi": 31.1,
+        "children": 1.2,
+        "assurés": 96
+      },
+      {
+        "groupe": "autres non-fumeurs",
+        "age": 39.4,
+        "bmi": 30.6,
+        "children": 1.1,
+        "assurés": 968
+      }
+    ]
+  },
+  "predictions_M1": {
+    "min": 3883.25064241741,
+    "max": 23706.920530956362
+  },
+  "coefficients_M3": [
+    {
+      "variable": "age",
+      "coefficient ($)": 256.85635253734847,
+      "IC 95 % bas": 232.8597009141831,
+      "IC 95 % haut": 278.4486870887359
+    },
+    {
+      "variable": "bmi",
+      "coefficient ($)": 339.19345361083685,
+      "IC 95 % bas": 282.18230061938425,
+      "IC 95 % haut": 401.7265875360749
+    },
+    {
+      "variable": "children",
+      "coefficient ($)": 475.50054514913734,
+      "IC 95 % bas": 241.26248594761194,
+      "IC 95 % haut": 714.1159909023653
+    },
+    {
+      "variable": "fumeur",
+      "coefficient ($)": 23848.53454191284,
+      "IC 95 % bas": 22767.57344172245,
+      "IC 95 % haut": 24971.34944941334
+    },
+    {
+      "variable": "homme",
+      "coefficient ($)": -131.31435939510507,
+      "IC 95 % bas": -739.0432383129782,
+      "IC 95 % haut": 566.0320714185918
+    },
+    {
+      "variable": "region_northwest",
+      "coefficient ($)": -352.96389942464083,
+      "IC 95 % bas": -1237.8349542362364,
+      "IC 95 % haut": 596.6677198554569
+    },
+    {
+      "variable": "region_southeast",
+      "coefficient ($)": -1035.02204938782,
+      "IC 95 % bas": -2083.42187481843,
+      "IC 95 % haut": -127.34052809555797
+    },
+    {
+      "variable": "region_southwest",
+      "coefficient ($)": -960.0509913008292,
+      "IC 95 % bas": -1873.907120193759,
+      "IC 95 % haut": -109.40064683675473
+    },
+    {
+      "variable": "constante",
+      "coefficient ($)": -11938.53857616715,
+      "IC 95 % bas": null,
+      "IC 95 % haut": null
+    }
+  ],
+  "r2_M3_tous_assures": 0.7509130345985207,
+  "erreurs_par_groupe_M5": [
+    {
+      "groupe": "fumeur, IMC < 30",
+      "assurés": 24,
+      "erreur moyenne ($)": 914.0,
+      "RMSE ($)": 4545.0,
+      "frais moyens ($)": 22923.0
+    },
+    {
+      "groupe": "fumeur, IMC ≥ 30",
+      "assurés": 30,
+      "erreur moyenne ($)": -545.0,
+      "RMSE ($)": 5027.0,
+      "frais moyens ($)": 41429.0
+    },
+    {
+      "groupe": "non-fumeur, IMC < 30",
+      "assurés": 95,
+      "erreur moyenne ($)": -230.0,
+      "RMSE ($)": 3935.0,
+      "frais moyens ($)": 7640.0
+    },
+    {
+      "groupe": "non-fumeur, IMC ≥ 30",
+      "assurés": 119,
+      "erreur moyenne ($)": -323.0,
+      "RMSE ($)": 4472.0,
+      "frais moyens ($)": 8039.0
+    }
+  ],
+  "residus_M5": {
+    "moyenne": -203.92867013326222,
+    "ecart_type": 4367.734935776887
+  }
+}
